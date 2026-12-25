@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melque Ramos — Bíblia e Teologia</title>
+<meta name="description" content="Artigos e links de Melque Ramos: Bíblia e Teologia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100svh;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #f3ead8;
+    background: #171310 url("fundo.jpg") center / cover no-repeat fixed;
+    display: flex; align-items: center; justify-content: center;
+    padding: 48px 20px 40px;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0;
+    background: linear-gradient(rgba(16,12,9,.62), rgba(16,12,9,.78));
+  }
+  main { position: relative; width: 100%; max-width: 430px; text-align: center; }
+  h1 { font-size: clamp(44px, 12vw, 60px); font-weight: 500; letter-spacing: .01em; line-height: 1.05; }
+  h1 em { font-style: italic; }
+  .linha {
+    margin-top: 10px; font-size: clamp(21px, 5.6vw, 26px); font-weight: 500;
+    letter-spacing: .04em; color: #e6d9bd;
+  }
+  .linha em { font-style: italic; }
+  nav { margin-top: 42px; display: grid; gap: 14px; }
+  a.botao {
+    display: block; padding: 15px 20px; border-radius: 999px;
+    border: 1px solid rgba(243,234,216,.55);
+    color: #f3ead8; text-decoration: none;
+    font-size: 21px; font-weight: 500; letter-spacing: .02em;
+    background: rgba(23,19,16,.38); backdrop-filter: blur(3px);
+    transition: background .2s ease, color .2s ease;
+  }
+  a.botao:hover, a.botao:focus-visible { background: rgba(243,234,216,.92); color: #241c14; }
+  a.destaque { background: #f3ead8; color: #241c14; border-color: #f3ead8; }
+  a.destaque:hover, a.destaque:focus-visible { background: #fff8ea; }
+  footer { margin-top: 44px; font-size: 17px; letter-spacing: .06em; color: rgba(243,234,216,.75); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Melque <em>Ramos</em></h1>
+  <p class="linha">Bíblia e <em>Teologia</em></p>
+  <nav>
+    <a class="botao destaque" href="https://www.academia.edu/184874535">Entre o Lar e a Sinagoga — artigo novo</a>
+    <a class="botao" href="https://epromaq.academia.edu/MelqueRamos">Meus outros artigos</a>
+    <a class="botao" href="http://lattes.cnpq.br/0821824364051127">Currículo Lattes</a>
+    <a class="botao" href="mailto:omelqueramos@gmail.com">Contato por e-mail</a>
+  </nav>
+  <footer>@melque.ramos</footer>
+</main>
+</body>
+</html>
